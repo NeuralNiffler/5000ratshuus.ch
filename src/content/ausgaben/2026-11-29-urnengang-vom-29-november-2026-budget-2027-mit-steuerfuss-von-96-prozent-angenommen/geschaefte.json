@@ -1,0 +1,24 @@
+[
+  {
+    "id": "2026-11-29-budget-2027",
+    "titel": "Budget 2027 der Einwohnergemeinde Aarau mit einem Steuerfuss von 96%",
+    "art": "volksabstimmung",
+    "urheber": null,
+    "ereignis": null,
+    "referendumspflichtig": false,
+    "tags": [
+      "Finanzen"
+    ],
+    "sitzungsdatum": "2026-11-29",
+    "publikationsdatum": "2026-11-29",
+    "quellen": [
+      {
+        "url": "https://www.aarau.ch/politik-verwaltung/aktuelles.html/204/news/12014",
+        "label": "Stadt Aarau: Abstimmung vom 29. November 2026; Ergebnis",
+        "typ": "amtliche_publikation"
+      }
+    ],
+    "gruppe": "sonstige",
+    "kurztext": "6423 Ja- zu 1275 Nein-Stimmen bei einer Stimmbeteiligung von 52.8 Prozent. Die Zahlen des Budgets sind Prognosen (budgetiert, nicht effektiv)."
+  }
+]
